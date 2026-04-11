@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+langchain
+langchain-openai
+python-dotenv
+aiosqlite
+httpx
+python-multipart
+email-validator
